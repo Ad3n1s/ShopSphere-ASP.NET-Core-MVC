@@ -28,6 +28,10 @@ ShopSphere is a personal development project built from scratch. It provides an 
 - Session-based cart functionality
 - Responsive user interface
 
+## Responsive Design
+
+ShopSphere is designed to work across different screen sizes, including desktop computers, tablets and mobile devices. The layout and interface adapt to provide a consistent shopping experience regardless of the device being used.
+
 ## Requirements
 
 To run this project locally, you will need:
