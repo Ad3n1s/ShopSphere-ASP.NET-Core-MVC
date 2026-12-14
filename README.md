@@ -5,6 +5,23 @@ A full-stack e-commerce web application developed using C# and ASP.NET Core MVC.
 
 ShopSphere is a personal development project built from scratch. It provides an online shopping experience, including product browsing, search, shopping cart functionality, checkout and email verification.
 
+## Screenshots
+
+### Home Page
+![Home Page](Screenshots/home-page.PNG)
+
+### Products
+![Products](Screenshots/products.PNG)
+
+### Product Details
+![Product Details](Screenshots/item-view.PNG)
+
+### Shopping Cart
+![Shopping Cart](Screenshots/cart-page.PNG)
+
+### Checkout
+![Checkout](Screenshots/payment-page.PNG)
+
 ## Technologies Used
 
 - C#
