@@ -1,0 +1,40 @@
+﻿    <head>
+        <link rel="stylesheet" href="~/css/konfirm.css" asp-append-version="true"/>
+    </head>
+
+    <form method="post" action="ConfirmCode/Verify">
+        <div class="konfirm">
+            <div class="konfirm-top">
+                <img src="~/pictures/VerificationPage/email-3.png">
+                <h1>Te kemi derguar nje kod në email tënd!</h1>
+                <h2>Ju lutem shkruaj kodin për të përfunduar porosinë.</h2>
+            </div>
+            <div class="konfirm-code">
+                <input type="text" maxlength="1" inputmode="numeric" name="code1">
+                <input type="text" maxlength="1" inputmode="numeric" name="code2">
+                <input type="text" maxlength="1" inputmode="numeric" name="code3">
+                <input type="text" maxlength="1" inputmode="numeric" name="code4">
+                <input type="text" maxlength="1" inputmode="numeric" name="code5">
+                <input type="text" maxlength="1" inputmode="numeric" name="code6">
+            </div>
+            <div class="konfirm-bottom">
+                <div class="bottom-main">
+                    <button type="submit" id="confirmButton" class="confirm-button" disabled>Konfirmo kodin</button>
+                </div>
+
+                <div class="bottom-tags">
+                    <h1>Nuk e moret kodin?</h1>
+                    <button type="button" id="resend">Ridergo kodin</button>
+                    <h6></h6>
+                    <h2 id="timer">01:00</h2>
+                </div>
+            </div>
+        </div>
+    </form>
+
+    <style>
+        footer{
+            margin-top: 250px;
+        }
+    </style>
+    <script asp-append-version="true" src="~/js/konfirm.js"></script>
