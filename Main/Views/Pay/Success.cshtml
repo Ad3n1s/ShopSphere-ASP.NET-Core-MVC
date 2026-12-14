@@ -1,0 +1,101 @@
+﻿@model Dictionary<Item, int>
+
+
+<head>
+    <link asp-append-version="true" rel="stylesheet" href="~/css/PaySuccess.css">
+</head>
+
+<div class="order-main">
+    <div class="order-top">
+        <div class="order-logo">
+            <div class="logo-order">
+                <img src="~/pictures/SuccessPage/white-tick.png">
+            </div>
+        </div>
+        <div class="order-text">
+            <h1>Faleminderit për porosinë!</h1>
+            <h2>Porosia juaj u pranua me sukses.</h2>
+        </div>
+        <div class="order-top-info">
+            <h1>Porosia #@ViewBag.OrderId</h1>
+            <h6></h6>
+            <h2><img src="~/pictures/SuccessPage/calendar.png"> @ViewBag.OrderPlaced</h2>
+        </div>
+    </div>
+</div>
+
+<div class="order-middle">
+    <div class="order-m-top">
+        <h1>Detajet e porosisë</h1>
+        <h6></h6>
+    </div>
+
+    <div class="order-m-items">
+        @{
+            var shuma = 00.00;
+        }
+        @foreach(var item in Model)
+        {
+            if (item.Key.Discount > 0)
+            {
+
+                shuma += (item.Key.ItemPrice - (item.Key.ItemPrice * item.Key.Discount / 100)) * item.Value;
+            }
+            else
+            {
+                shuma += item.Key.ItemPrice * item.Value;
+            }
+            var picture_url = "/CategoriesPicutres" + item.Key.ItemPictureURL + ".jpg";
+
+            <div class="order-item">
+                <div class="o-img">
+                    <img src=@picture_url>
+                </div>
+                <div class="o">
+                    <div class="o-info">
+                        <h1>@item.Key.ItemName</h1>
+                        <h2>Sasia: @item.Value</h2>
+                    </div>
+                    <div class="o-price">
+                        @if(item.Key.Discount > 0)
+                        {
+                            <del>€@item.Key.ItemPrice</del>
+                            <h1 style="color: red; margin-top: 0">€@((item.Key.ItemPrice - (item.Key.ItemPrice * item.Key.Discount / 100)).ToString("F2"))</h1>
+                        }
+                        else
+                        {
+                            <h1>€@item.Key.ItemPrice</h1>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+        
+    </div>
+
+    <div class="order-shuma">
+        <div class="order-t">
+            <h1>Nënshuma:</h1>
+            <h2>€@shuma.ToString("F2")</h2>
+        </div>
+        <div class="order-t">
+            <h1 style="padding-right: 28px;">Dërgesa:</h1>
+            <h2>€2.50</h2>
+        </div>
+        <div class="order-tot">
+            <h1>Totali:</h1>
+            <h2>€@((shuma + 2.50).ToString("F2"))</h2>
+        </div>
+    </div>
+</div>
+
+<div class="info-text">
+    <div class="info-t-img">
+        <img src="~/pictures/SuccessPage/fast-dev.png">
+    </div>
+    <h5></h5>
+    <div class="info-t">
+        <h1>Ky porosi do të arrijë brenda disa ditëve pune,</h1>
+        <h2>ju lutem ruani këtë link nëse dëshironi të kontrolloni sërish porosinë tuaj më vonë.</h2>
+    </div>
+</div>
