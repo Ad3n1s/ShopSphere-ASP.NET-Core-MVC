@@ -1,0 +1,370 @@
+.images-info{
+    display: flex;
+    flex-direction: row;
+    padding-left: 8%;
+}
+
+
+.main-images{
+    display: flex;
+    flex-direction: column;
+    margin-top: 23px;
+}
+
+.images-split{
+    display: flex;
+    flex-direction: row;
+    padding-top: 8px;
+}
+
+.images-split img {
+        height: 31px;
+        margin-left: 8px;
+        border: 2px solid #D4D0C3;
+        border-radius: 3px;
+    }
+    .images-split img:hover {
+        cursor: pointer;
+    }
+        #main-image {
+    width: 98%;
+    border-radius: 7px;
+}
+
+    .main-purchase{
+    padding-left: 10px;
+        padding-right: 10px;
+}
+
+.tags{
+    padding-top: 14px;
+
+}
+
+.tags h1{
+    margin: 0;
+    font-family: 'Open Sans';
+    font-weight: 600;
+    color: #26302D;
+}
+
+.tags h3{
+    width: 78%;
+    font-family: 'Open Sans';
+    font-size: 13px;
+    color: #26302D;
+    font-weight: 400;
+}
+
+
+.tag-buttons{
+    display: flex;
+    flex-direction: row;
+    min-width: 125px;
+    width: 200px;
+    justify-content: space-around;
+    box-shadow: 0px 0px 0px 1px #ccc4c4;
+    border-radius: 4px;
+    height: 44px;
+    align-items: center;
+}
+
+.tag-buttons button{
+
+    background: transparent;
+    border: none;
+    font-size: 21px;
+    font-family: 'Roboto Mono';
+    font-weight: 300;
+}
+
+.tag-buttons h1{
+    margin: 0;
+    font-weight: 400;
+    font-size: 21px;
+}
+
+
+
+
+.tags-sp{
+    display: flex;
+    flex-direction: row;
+}
+
+
+.tag-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 250px;
+    background: #26302D;
+    margin-left: 20px;
+    border-radius: 5px;
+    border: none;
+    height: 45px;
+}
+.tag-main:hover{
+    cursor: pointer;
+    background:#151a19;
+}
+.tag-main h1{
+    margin: 0;
+    font-size: 15px;
+    color: white;
+    font-family: 'Open Sans';
+    font-weight: 400;
+    padding-left: 7px;
+}
+.tag-main img{
+    height: 25px;
+}
+
+#hov:hover{
+    cursor: pointer;
+}
+
+.row{
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 15px;
+}
+
+.row h1{
+    margin: 0;
+    font-size: 13px;
+    font-family: 'Open Sans';
+    font-weight: 400;
+}
+.row h2{
+    margin: 0;
+    padding-left: 14px;
+    font-size: 12px;
+    font-weight: 300;
+    color: green;
+}
+
+.row img{
+    height: 16px;
+    padding-left: 13px;
+}
+.row img:hover{
+    cursor: pointer;
+}
+
+.pershkrim{
+    padding-left: 8%;
+    padding-top: 20px;
+}
+
+.pershkrim h1{
+    margin: 0;
+    border-bottom: 1px solid #dadada;
+    height: 36px;
+    font-size: 20px;
+    font-weight: 400;
+    width: 95%;
+}
+
+.pershkrim p{
+    font-size: 13px;
+    font-weight: 400;
+    max-width: 600px;
+}
+.similar{
+    width: 100%;
+    height: auto;
+    display: flow-root;
+
+}
+.similar-items {
+    height: auto;
+    display: flex;
+    justify-content: start;
+    gap: 11px;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-left: 8%;
+    padding-top: 24px;
+    padding-bottom: 50px;
+}
+
+.similar-item {
+    position: relative;
+    width: 292px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 8px;
+    box-shadow: 0px 0px 0px 1px #f0f0f0;
+    transition: all 0.5s ease;
+    height: 369px;
+    background: white;
+}
+.similar-item:hover {
+        cursor: pointer;
+        box-shadow: 0px 0px 13px 1px #cfcfcf;
+    }
+
+    .similar-item img {
+        border-radius: 8px;
+        height: 245px;
+        width: 90%;
+        object-fit: cover;
+        will-change: transform;
+        transform: translateZ(0);
+    }
+
+    .similar-item h4 {
+        margin: 0;
+        display: flex;
+        align-items: start;
+        width: 100%;
+        margin-left: 29px;
+        margin-top: 10px;
+        font-size: 17px;
+        font-family: 'Open Sans';
+        font-weight: 345;
+    }
+
+    .similar-item h1 {
+        margin: 0;
+        width: 100%;
+        margin-left: 16px;
+        color: black;
+        font-size: 20px;
+        font-weight: 360;
+        margin-bottom: 19px;
+        margin-top: 6%;
+        font-family: 'Open Sans';
+    }
+
+    .similar-item h3 {
+        margin: 0;
+        width: 100%;
+        margin-left: 16px;
+        color: black;
+        font-size: 20px;
+        font-weight: 360;
+        margin-bottom: 19px;
+        margin-top: 6%;
+        font-family: 'Open Sans';
+    }
+
+#main-s{
+    margin: 0;
+    padding-left: 8%;
+    font-size: 21px;
+    font-weight: 300;
+    font-family: 'Roboto Mono';
+}
+
+#st{border-bottom: 1px solid rgb(211, 202, 202); width: 70%;}
+
+@media (max-width: 900px){
+    .images-info {
+    display: flex;
+    flex-direction: column;
+    padding-left: 2%;
+}
+    #main-image {
+    width: 97%;
+    border-radius: 7px;
+}   
+    #st{
+        width: 99%;
+    }
+    #main-s{
+        padding-left: 4%;
+    }
+    .pershkrim{
+        padding-left: 4%;
+    }
+}
+
+
+@media (max-width: 550px) {
+    .tag-main {
+        width: 220px;
+    }
+        .similar-items {padding-left: 0%;justify-content: center;}
+
+}
+
+#item-discounted {
+    color: red;
+}
+
+.main-images{
+    position: relative;
+}
+
+
+.prod-badge {
+    position: absolute;
+    top: 14px;
+    left: 18px;
+    background: red;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.prices-d del {
+    font-size: 15px;
+    padding-left: 4px;
+    font-family: 'Open Sans';
+    font-weight: 400;
+    color: #999;
+}
+
+
+
+a {text-decoration: none;
+color: black;}
+
+
+.prod-badge {
+    position: absolute;
+    top: 14px;
+    left: 18px;
+    background: red;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.seperate del {
+    font-size: 13px;
+    padding-left: 17px;
+    font-family: 'Open Sans';
+    font-weight: 350;
+    color: #999;
+}
+
+
+#item-discounted {
+    color: red;
+}
+
+
+
+
+#item-discounted {
+    color: red;
+}
+
+
+.prices-prod del {
+    font-size: 11px;
+    font-family: 'Open Sans';
+    font-weight: 350;
+    color: #999;
+}

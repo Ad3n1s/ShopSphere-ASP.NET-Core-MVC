@@ -1,0 +1,149 @@
+﻿.konfirm {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 45px;
+}
+
+.konfirm-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+    .konfirm-top h1 {
+        margin: 0;
+        font-family: 'Open Sans';
+        font-size: clamp(17px, 3vw, 35px);
+        font-weight: 700;
+        color: #252B32;
+    }
+
+    .konfirm-top h2 {
+        margin: 0;
+        font-family: 'Open Sans';
+        font-size: clamp(13px, 3vw, 20px);
+        font-weight: 450;
+        color: #252B32;
+        padding-top: 4px;
+    }
+
+
+    .konfirm-top img {
+        height: 150px;
+        padding-top: 30px;
+    }
+
+.konfirm-code {
+    padding-top: 40px;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+
+    .konfirm-code input {
+        border: none;
+        width: 45px;
+        height: 54px;
+        border-radius: 12px;
+        text-align: center;
+        font-size: 24px;
+        font-family: 'Open Sans';
+        font-weight: 500;
+        border: 1px solid #c4c4c4;
+    }
+
+        .konfirm-code input:focus {
+            outline: none;
+        }
+
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+
+.bottom-main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+    .bottom-main button {
+        width: 282px;
+        height: 45px;
+        border-radius: 10px;
+        border: none;
+        background: #E6E3DA;
+        color: #4D4945;
+        cursor: not-allowed;
+        transition: all 0.3s ease;
+        margin-top: 15px;
+        font-size: 16px;
+        font-family: 'Open Sans';
+        font-weight: 400;
+    }
+
+        .bottom-main button.active {
+            background: #626D4C;
+            color: white;
+            cursor: pointer;
+        }
+
+            .bottom-main button.active:hover {
+                background: #505A3E;
+            }
+
+
+.bottom-tags {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+    .bottom-tags h1 {
+        margin: 0;
+        font-size: 16px;
+        font-weight: 600;
+        font-family: 'Open Sans';
+        color: #252B32;
+    }
+
+    .bottom-tags button {
+        background: none;
+        border: none;
+        border: 2px solid #626D4C;
+        border-radius: 11px;
+        padding: 7px;
+        margin: 15px 17px;
+        font-size: 16px;
+        font-weight: 500;
+        font-family: 'Open Sans';
+        transition: all 0.4s ease;
+    }
+
+        .bottom-tags button:hover {
+            cursor: pointer;
+            background: #626D4C;
+            color: #FFFFFF;
+        }
+
+    .bottom-tags h6 {
+        height: 41px;
+        border-right: 2px solid #626D4C;
+        margin-right: 12px;
+    }
+
+    .bottom-tags h2 {
+        font-size: 15px;
+        font-family: 'Open Sans';
+        font-weight: 680;
+        color: #252B32;
+    }

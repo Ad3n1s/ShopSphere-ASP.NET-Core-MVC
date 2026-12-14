@@ -1,0 +1,343 @@
+.top-c{
+    display: flex;
+    align-items: center;
+    padding-left: 8%;
+    padding-top: 27px;
+
+}
+.top-c h1{
+    margin: 0;
+    padding-left: 7px;
+    font-size: 16px;
+    font-family: 'Roboto Mono';
+    FONT-WEIGHT: 400;
+    color: #203B38;
+}
+
+.top-c h2 {
+    margin: 0;
+    border-bottom: 4px solid rgb(231, 191, 117);
+    width: 28px;
+}
+
+.top-i {
+    padding-left: 8%;
+}
+
+.top-i h1{
+    font-size: 31px;
+    font-family: 'Roboto Mono';
+    font-weight: 700;
+    color: #26302D;
+}
+
+
+.prod-top{
+    display: flex;
+    flex-direction: row;
+}
+
+
+.image img{
+    height: 112px;
+    width: 137px;
+    object-fit: cover;
+    padding-top: 4px;
+    border-radius: 8px;
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+}
+
+.info-top{
+    padding-left: 12px;
+    padding-bottom: 12px;
+}
+
+.i {
+    display: flex;
+    flex-direction: row;
+    padding-left: 13px;
+    align-items: center;
+    padding-bottom: 7px;
+}
+
+
+.i img{
+    height: 13px;
+    padding-right: 6px;
+}
+
+.i h1{
+    margin: 0;
+    font-size: 13px;
+    font-family: 'Roboto Mono';
+    font-weight: 300;
+}
+
+.i h3{
+    margin: 0;
+    padding-left: 9px;
+    font-size: 13px;
+    font-family: 'Open Sans';
+    font-weight: 300;
+}
+
+.info-top h1{
+    margin: 0;
+    font-size: 17px;
+    font-family: 'Open Sans';
+    font-weight: 500;
+    width: 230px;
+    max-width: 300px;
+}
+.info-top h3{
+    margin: 0;
+    font-family: 'Roboto Mono';
+    font-size: 18px;
+    font-weight: 320;
+}
+
+.border {
+    display: flex;
+    flex-direction: row;
+    background: white;
+    padding: 11px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgb(35 48 43 / 42%);
+    height: 240px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+
+.quan{
+    display: flex;
+    flex-direction: row;
+    width: 134px;
+    height: 15px;
+    padding-top: 10px;
+    padding-bottom: 11px;
+    background: white;
+    border-radius: 14px;
+    justify-content: space-around;
+    align-items: center;
+    margin-left: 12px;
+    margin-bottom: 20px;
+    margin-top: 11px;
+    box-shadow: 0px 0px 2px 1px #e4e4e4;
+}
+.quan h1{
+    margin: 0;
+    font-size: 16px;
+    font-family: 'Roboto Mono';
+    font-weight: 400;
+}
+
+
+.quan button{
+    margin: 0;
+    font-size: 16px;
+    font-family: 'Roboto Mono';
+    font-weight: 400;
+    background:transparent;
+    border: none;
+}
+
+.quan button:hover{
+    cursor: pointer;
+}
+
+
+.produktet{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+
+.prod-items{
+    display: flex;
+    flex-direction: column;
+    margin-left: 8%;
+}
+
+
+.checkout-top h1{
+    margin: 0;
+    font-size: 23px;
+    font-family: 'Open Sans';
+    font-weight: 400;
+    padding-bottom: 22px;
+}
+.checkout-middle{
+    display: flex;
+    flex-direction: column;
+}
+
+.middle-split {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.middle-split h1{
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Open Sans';
+}
+.middle-split h3{
+    margin: 0;
+    font-size: 13px;
+    font-family: 'Roboto Mono';
+    font-weight: 400;
+}
+
+#line {
+    margin: 0;
+    border-bottom: 1px solid black;
+    padding-top: 25px;
+}
+
+.total- {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.total- h1{
+    font-size: 21px;
+    font-weight: 400;
+    font-family: 'Open Sans';
+}
+
+.total- h3{
+    font-size: 14px;
+    font-weight: 400px;
+    font-family: 'Roboto Mono';
+}
+
+
+.checkout{
+    margin-left: auto;
+    margin-right: 5%;
+    background: white;
+    box-shadow: 0 2px 6px rgb(35 48 43 / 22%);
+    padding: 30px;
+    border-radius: 12px;
+    width: 300px;
+    height: 300px;
+}
+
+
+.checkout-final {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 297px;
+    height: 47px;
+    background: #1F403A;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+.checkout-final:hover{
+    background: #18342F;
+    cursor: pointer;
+}
+
+.checkout-final h1{
+    margin: 0;
+    font-size: 16px;
+    color: white;
+    font-weight: 400;
+}
+
+.checkout-final img{
+    height: 20px;
+    padding-left: 10px;
+}
+
+.goback {
+    width: 290px;
+    height: 39px;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 16px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 4px 1px #e4e4e4;
+    margin-left: 3px;
+    transition: all 0.3s ease;
+}
+.goback:hover {
+    background: #1F403A;
+    cursor: pointer;
+}
+.goback:hover h1{
+    color: white;
+}
+
+.goback h1 {
+    margin: 0;
+    font-size: 14px;
+    color: black;
+    font-family: 'Roboto Mono';
+    font-weight: 300;
+}
+
+.binn button{
+    border: none;
+    background: transparent;
+}
+
+
+.binn img {
+    height: 29px;
+    padding-left: 70px;
+    padding-top: 6px;
+    padding-right: 10px;
+}
+
+.binn img:hover{
+    cursor: pointer;
+}
+
+
+
+@media (max-width: 575px){
+    .info-top h1{width: 125px;}
+    .binn img {padding-left: 5px;}
+    .checkout {margin-left: auto; margin-right: auto;}
+    .prod-items {margin-left: auto; margin-right: auto;}
+    .top-c {padding-left: 3%;}
+    .top-i {padding-left: 3%;}
+    .border{
+        margin-right: 0;
+    }
+    .image img {width: 125px}
+    .checkout {
+        width: 288px;
+        height: 295px;
+    }
+}
+
+
+#item-discounted-change {
+    color: red;
+}
+
+.sppl {
+    display: flex;
+}
+
+.sppl del{
+    font-size: 13px;
+    padding-left: 3px;
+    font-weight: 420;
+    font-family: 'Open Sans';
+    color: #999;
+}

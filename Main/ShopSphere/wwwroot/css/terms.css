@@ -1,0 +1,61 @@
+﻿.top-c {
+    display: flex;
+    align-items: center;
+    padding-left: 8%;
+    padding-top: 27px;
+}
+
+    .top-c h1 {
+        margin: 0;
+        padding-left: 14px;
+        font-size: 16px;
+        font-family: 'Roboto Mono';
+        FONT-WEIGHT: 400;
+        color: #203B38;
+    }
+
+    .top-c h2 {
+        margin: 0;
+        border-bottom: 4px solid rgb(231, 191, 117);
+        width: 28px;
+    }
+
+.me {
+    padding-left: 8%;
+}
+
+    .me h1 {
+        font-size: clamp(17px, 3vw, 37px);
+        font-family: 'Roboto Mono';
+        color: #203B38;
+        font-weight: 800;
+        max-width: 93%;
+    }
+
+    .me h2 {
+        max-width: 460px;
+        font-size: clamp(14px, 3vw, 16px);
+        font-weight: 400;
+        color: #203B38;
+        font-family: 'Roboto Mono';
+    }
+
+    .me p {
+        max-width: 460px;
+        font-size: 16px;
+        font-weight: 400;
+        color: #203B38;
+        font-family: 'Roboto Mono';
+    }
+
+
+.big {
+    padding-bottom: 30px;
+}
+
+
+@media (max-width: 600px){
+    .me {
+        padding-left: 2%;
+    }
+}
